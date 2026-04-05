@@ -1,7 +1,7 @@
 /*
-Sequência fibonacci:
+Fibonacci sequence:
 
-A sequência Fibonacci é uma sucessão de números onde cada número, a partir do terceiro, é a soma dos dois anteriores. A sequência começa com 0 e 1, e os números seguintes são 1, 2, 3, 5, 8, 13, e assim por diante.
+The Fibonacci sequence is a succession of numbers where each number, starting from the third, is the sum of the previous two. The sequence begins with 0 and 1, and the following numbers are 1, 2, 3, 5, 8, 13, and so on.
 */
 
 #include <iostream>
@@ -9,14 +9,14 @@ A sequência Fibonacci é uma sucessão de números onde cada número, a partir 
 
 using namespace std;
 
-// Variáveis
+// Variables
 
     int x=0;
     int y=1;
     int z=0;
     int interator=0;
 
-// Prototipagem de funções
+// Prototyping of functions
 
 void fibonacci(int limit);
 
@@ -24,7 +24,7 @@ int main()
 {
     int endExecution=0;
 
-    cout << "Este e um exercicio executando uma sequencia fibonacci. Insira um numero inteiro para ser o limite do programa: ";
+    cout << "This is an exercise running a fibonacci sequence. Enter an integer number to be the program limit: ";
     cin >> endExecution;
 
     fibonacci(endExecution);
